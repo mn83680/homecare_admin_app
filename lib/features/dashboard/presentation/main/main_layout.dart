@@ -261,7 +261,7 @@ class _MainLayoutState extends State<MainLayout>
           child: Column(
             children: [
               // رأس القائمة
-              _buildDrawerHeader(),
+              //_buildDrawerHeader(),
 
               // عناصر التنقل
               Expanded(
@@ -289,51 +289,51 @@ class _MainLayoutState extends State<MainLayout>
     );
   }
 
-  Widget _buildDrawerHeader() {
-    return Container(
-      padding: const EdgeInsets.all(24),
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          colors: [Color(0xFF6366F1), Color(0xFF8B5CF6)],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        ),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Container(
-            padding: const EdgeInsets.all(12),
-            decoration: BoxDecoration(
-              color: Colors.white.withOpacity(0.2),
-              borderRadius: BorderRadius.circular(16),
-            ),
-            child: const Icon(
-              MaterialCommunityIcons.home_heart,
-              color: Colors.white,
-              size: 32,
-            ),
-          ),
-          const SizedBox(height: 16),
-          const Text(
-            'HomeCare Pro',
-            style: TextStyle(
-              color: Colors.white,
-              fontSize: 24,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-          const Text(
-            'نظام إدارة الرعاية المنزلية',
-            style: TextStyle(
-              color: Colors.white70,
-              fontSize: 14,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
+  // Widget _buildDrawerHeader() {
+  //   // return Container(
+  //   //   padding: const EdgeInsets.all(24),
+  //   //   decoration: const BoxDecoration(
+  //   //     gradient: LinearGradient(
+  //   //       colors: [Color(0xFF6366F1), Color(0xFF8B5CF6)],
+  //   //       begin: Alignment.topLeft,
+  //   //       end: Alignment.bottomRight,
+  //   //     ),
+  //   //   ),
+  //   //   child: Column(
+  //   //     crossAxisAlignment: CrossAxisAlignment.start,
+  //   //     children: [
+  //   //       Container(
+  //   //         padding: const EdgeInsets.all(12),
+  //   //         decoration: BoxDecoration(
+  //   //           color: Colors.white.withOpacity(0.2),
+  //   //           borderRadius: BorderRadius.circular(16),
+  //   //         ),
+  //   //         child: const Icon(
+  //   //           MaterialCommunityIcons.home_heart,
+  //   //           color: Colors.white,
+  //   //           size: 32,
+  //   //         ),
+  //   //       ),
+  //   //       const SizedBox(height: 16),
+  //   //       const Text(
+  //   //         'HomeCare Pro',
+  //   //         style: TextStyle(
+  //   //           color: Colors.white,
+  //   //           fontSize: 24,
+  //   //           fontWeight: FontWeight.bold,
+  //   //         ),
+  //   //       ),
+  //   //       const Text(
+  //   //         'نظام إدارة الرعاية المنزلية',
+  //   //         style: TextStyle(
+  //   //           color: Colors.white70,
+  //   //           fontSize: 14,
+  //   //         ),
+  //   //       ),
+  //   //     ],
+  //   //   ),
+  //   // );
+  // }
 
   Widget _buildNavigationTile(int index, NavigationItem item) {
     final isSelected = _selectedIndex == index;

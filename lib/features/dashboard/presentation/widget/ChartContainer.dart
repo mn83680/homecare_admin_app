@@ -54,8 +54,7 @@ class ServiceRequestTrendsChart extends StatelessWidget {
   Widget build(BuildContext context) {
     return ChartContainer(
       title: 'Service Request Trends',
-      // Replace with your actual chart widget
-      chart: Center(child: Image.network('https://i.imgur.com/gY8VpBq.png')),
+      chart: Center(child: Image.asset('assets/images/1.png')),
     );
   }
 }
@@ -67,8 +66,7 @@ class ServiceCategoriesChart extends StatelessWidget {
   Widget build(BuildContext context) {
     return ChartContainer(
       title: 'Service Categories',
-      // Replace with your actual chart widget
-      chart: Center(child: Image.network('https://i.imgur.com/B14g3s3.png')),
+      chart: Center(child: Image.asset('assets/images/2.png')),
     );
   }
 }
@@ -80,8 +78,7 @@ class WorkerPerformanceChart extends StatelessWidget {
   Widget build(BuildContext context) {
     return ChartContainer(
       title: 'Worker Performance',
-      // Replace with your actual chart widget
-      chart: Center(child: Image.network('https://i.imgur.com/jI9Jm2g.png')),
+      chart: Center(child: Image.asset('assets/images/3.png')),
     );
   }
 }

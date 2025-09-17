@@ -104,7 +104,7 @@ class _LoginViewState extends State<LoginView> {
         children: [
           const SizedBox(height: 30),
           const Text(
-            'Welcome Back',
+            'Welcome admin',
             style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: 10),

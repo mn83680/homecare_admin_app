@@ -26,22 +26,9 @@ class DashboardScreen extends StatelessWidget {
                 ),
               ],
             ),
-            ElevatedButton.icon(
-              onPressed: () {},
-              icon: const Icon(Icons.calendar_today_outlined, size: 16),
-              label: const Text('Last 7 Days'),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.white,
-                foregroundColor: Colors.black54,
-                elevation: 1,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(8),
-                ),
-              ),
-            ),
+
             // Header
 
-            const SizedBox(height: 24),
 
             // Summary Cards Grid
             GridView.count(
