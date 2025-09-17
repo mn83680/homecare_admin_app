@@ -142,4 +142,5 @@ class UserInfoCard extends StatelessWidget {
       ],
     );
   }
+
 }
