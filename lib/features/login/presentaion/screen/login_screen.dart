@@ -102,7 +102,7 @@ class _LoginViewState extends State<LoginView> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const SizedBox(height: 30),
+          const SizedBox(height: 50),
           const Text(
             'Welcome admin',
             style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
@@ -112,7 +112,7 @@ class _LoginViewState extends State<LoginView> {
             'Login to your account to continue',
             style: TextStyle(fontSize: 16, color: Colors.grey),
           ),
-          const SizedBox(height: 40),
+          const SizedBox(height: 90),
           TextFormField(
             controller: _emailController,
             validator: (value) {
@@ -173,9 +173,13 @@ class _LoginViewState extends State<LoginView> {
                   )
                       : const Text('Login', style: TextStyle(fontSize: 18, color: Colors.white)),
                 ),
+
               );
+
             },
           ),
+          const SizedBox(height: 30),
+
         ],
       ),
     );
@@ -187,11 +191,13 @@ class _LoginViewState extends State<LoginView> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.center,
         children: const [
+          const SizedBox(height: 20),
+
           Text(
             'HomeCare Pro',
             style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.bold),
           ),
-          SizedBox(height: 10),
+          SizedBox(height: 20),
           Text(
             'Connecting homeowners with trusted service\nproviders for all your home care needs.',
             textAlign: TextAlign.center,

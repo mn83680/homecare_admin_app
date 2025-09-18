@@ -1,8 +1,6 @@
 // lib/features/user_management/presentation/widgets/user_info_card.dart
-
 import 'package:flutter/material.dart';
 import '../../domain/entities/user_entity.dart';
-import '../../../../../core/colors.dart'; // تأكد من أن هذا المسار صحيح
 
 class UserInfoCard extends StatelessWidget {
   final UserEntity user;
@@ -24,7 +22,8 @@ class UserInfoCard extends StatelessWidget {
 
     return Card(
       elevation: 2,
-      shadowColor: Colors.black12,
+      color: Colors.white ,
+      shadowColor: Colors.black,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12.0),
       ),

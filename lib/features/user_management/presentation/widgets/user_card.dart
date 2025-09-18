@@ -1,7 +1,5 @@
 // lib/user_management/presentation/widgets/user_card.dart
-
 import 'package:flutter/material.dart';
-
 import '../../domain/entities/user_entity.dart';
 
 class UserCard extends StatelessWidget {
@@ -13,6 +11,7 @@ class UserCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
+      color: Colors.white, // مثال على استخدام لون أزرق فاتح
       child: ListTile(
         title: Text('${user.firstName} ${user.lastName}'),
         subtitle: Text(user.email),

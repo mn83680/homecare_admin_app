@@ -18,9 +18,10 @@ class ServiceInfoCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
+      color: Colors.white, // الخلفية بيضاء
+      surfaceTintColor: Colors.white, // إلغاء أي تأثير Material3
       margin: const EdgeInsets.only(bottom: 16.0),
       elevation: 2,
-      shadowColor: Colors.black.withOpacity(0.1),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12.0),
       ),
@@ -50,7 +51,7 @@ class ServiceInfoCard extends StatelessWidget {
                       icon: const Icon(Icons.edit_outlined, color: Colors.blueAccent),
                       onPressed: onEdit,
                       tooltip: 'تعديل الخدمة',
-                      constraints: const BoxConstraints(), // لإزالة المساحة الزائدة حول الأيقونة
+                      constraints: const BoxConstraints(), // إزالة المساحة الزائدة حول الأيقونة
                       padding: const EdgeInsets.symmetric(horizontal: 8),
                     ),
                     IconButton(

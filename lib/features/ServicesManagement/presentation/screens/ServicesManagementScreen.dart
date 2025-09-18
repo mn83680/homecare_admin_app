@@ -70,7 +70,7 @@ class _ServicesManagementScreenState extends State<ServicesManagementScreen> {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
-                    'إدارة الخدمات',
+                    'Service Management',
                     textDirection: TextDirection.rtl,
                     style: TextStyle(
                       fontSize: 28,
@@ -96,7 +96,7 @@ class _ServicesManagementScreenState extends State<ServicesManagementScreen> {
                     );
                   },
                   icon: const Icon(Icons.add),
-                  label: const Text('إضافة خدمة'),
+                  label: const Text('Add'),
                   style: ElevatedButton.styleFrom(
                     backgroundColor: AppColors.mainColoer,
                     foregroundColor: Colors.white,

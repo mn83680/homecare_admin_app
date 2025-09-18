@@ -7,8 +7,8 @@ class AuthClient {
   static Dio create() {
     return Dio(
       BaseOptions(
-        baseUrl: "http://10.160.91.8:8000",
-
+        //baseUrl: "http://10.160.91.8:8000",
+        baseUrl: "http://192.168.10.69:8000",
         // baseUrl: "http://192.168.1.108:8000", // User Management Service
         connectTimeout: const Duration(seconds: 15),
         receiveTimeout: const Duration(seconds: 15),
@@ -22,7 +22,8 @@ class ApiClient {
   static Dio create() {
     final dio = Dio(
       BaseOptions(
-        baseUrl: "http://10.160.91.8:9000/api/", // أو البورت المناسب إذا كان لديك خادم ثاني
+        baseUrl: "http://192.168.10.69:9000/api/",
+        //baseUrl: "http://10.160.91.8:9000/api/", // أو البورت المناسب إذا كان لديك خادم ثاني
         //baseUrl: "http://192.168.1.108:9000/api/",
         connectTimeout: const Duration(seconds: 15),
         receiveTimeout: const Duration(seconds: 15),
@@ -49,6 +50,7 @@ class ApiClient {
           debugPrint("❌ Dio Error: ${e.message}");
           return handler.next(e);
         },
+
       ),
     );
 
